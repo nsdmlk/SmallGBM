@@ -102,6 +102,14 @@ The C library is compiled automatically on `pip install`. On macOS it produces `
 
 ---
 
+## Relationship to the Paper
+
+This library is the reference implementation of **SmallGBM** evaluated in the paper *"Small Data Machine Learning: The Trilemma of Low-Sample Tabular Regimes"*. The paper formalizes why mean-based second-order Taylor approximations fail on small data and benchmarks SmallGBM against XGBoost, LightGBM, and TabPFN under strict zero-tuning conditions.
+
+- **Paper (arXiv):** [2611.30118](https://arxiv.org/abs/2611.30118)
+- **DOI:** [10.48550/arXiv.2611.30118](https://doi.org/10.48550/arXiv.2611.30118)
+- **Manuscript and benchmarks:** [nsdmlk/SmallData-Trilemma](https://github.com/nsdmlk/SmallData-Trilemma)
+
 ## Installation
 
 ```bash
